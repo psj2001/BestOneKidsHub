@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# The production domain is not confirmed. Replace this with the absolute sitemap URL before launch.
+Sitemap: /sitemap.xml

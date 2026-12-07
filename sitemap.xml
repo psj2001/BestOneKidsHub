@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Production domain is not confirmed. Replace each loc with the full https URL before launch. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+        <loc>/index.html</loc>
+        <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
+        <loc>/about.html</loc>
+        <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
+        <loc>/programs.html</loc>
+        <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
+        <loc>/facilities.html</loc>
+        <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
+        <loc>/gallery.html</loc>
+        <lastmod>2026-12-07</lastmod>
+    </url>
+    <url>
+        <loc>/contact.html</loc>
+        <lastmod>2026-12-07</lastmod>
+    </url>
+</urlset>

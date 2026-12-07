@@ -1,0 +1,22 @@
+---
+description: Record every implementation and change so later sessions know what was already done
+alwaysApply: true
+---
+
+# Record what changed
+
+Before changing this project, read `PROJECT_LOG.md`. Use it as the record of decisions already made. Do not undo a logged decision unless the user asks.
+
+After you implement or change anything, update `PROJECT_LOG.md` in the same turn, before you finish.
+
+- Add a dated entry at the top, under the latest heading.
+- Say what changed, why, and which files were touched.
+- Keep each entry to a few sentences. Do not paste large code blocks.
+- If the work is a new area that does not belong in the running log, create a new Markdown file and link it from `PROJECT_LOG.md`.
+- Leave `READ-ME.txt` unchanged. It is the HTML Codex template note, not the project log.
+
+```markdown
+## 2026-12-07
+
+- Removed the trade license number from every public page and from page data. Files: `about.html`, `contact.html`, `index.html`, `programs.html`.
+```

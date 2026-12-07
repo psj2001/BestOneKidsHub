@@ -1,0 +1,23 @@
+{
+  "redirects": [
+    { "source": "/classes.html", "destination": "/programs.html", "permanent": false },
+    { "source": "/team.html", "destination": "/about.html", "permanent": false },
+    { "source": "/appointment.html", "destination": "/contact.html", "permanent": false },
+    { "source": "/call-to-action.html", "destination": "/contact.html", "permanent": false }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+      ]
+    },
+    {
+      "source": "/img/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=604800" }
+      ]
+    }
+  ]
+}
