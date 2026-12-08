@@ -527,15 +527,25 @@ a:hover {
 }
 
 .site-footer {
-    background: var(--navy);
-    color: rgba(255, 255, 255, 0.84);
-    padding-top: 3.5rem;
+    position: relative;
+    background:
+        radial-gradient(circle at 12% 0%, rgba(121, 184, 45, 0.22), transparent 34%),
+        radial-gradient(circle at 88% 8%, rgba(0, 139, 197, 0.2), transparent 32%),
+        linear-gradient(180deg, #0a3d68 0%, var(--navy) 48%, #052742 100%);
+    color: rgba(255, 255, 255, 0.88);
+    padding: 3.4rem 0 1.8rem;
+    overflow: hidden;
+    text-align: center;
 }
 
-.site-footer h2 {
-    color: var(--white);
-    font-size: 1.35rem;
-    margin-bottom: 1rem;
+.site-footer::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto;
+    height: 5px;
+    background: linear-gradient(90deg, var(--green), var(--yellow), var(--pink), var(--blue));
+    background-size: 200% 100%;
+    animation: footer-band 10s ease-in-out infinite;
 }
 
 .site-footer a {
@@ -547,12 +557,31 @@ a:hover {
     color: var(--yellow);
 }
 
+.footer-inner {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 46rem;
+}
+
 .site-footer .logo-pad {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     background: var(--white);
-    border-radius: 1rem;
-    padding: 0.4rem 0.7rem;
-    margin-bottom: 1rem;
+    border-radius: 1.25rem;
+    padding: 0.55rem 0.9rem;
+    margin-bottom: 1.15rem;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.site-footer .logo-pad:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.22);
+    color: inherit;
 }
 
 .site-footer .logo-pad img {
@@ -560,22 +589,93 @@ a:hover {
     width: auto;
 }
 
+.footer-blurb {
+    max-width: 34rem;
+    margin: 0 0 1.5rem;
+    color: rgba(255, 255, 255, 0.84);
+    font-size: 1.05rem;
+    line-height: 1.65;
+}
+
+.footer-nav {
+    width: 100%;
+    margin-bottom: 1.35rem;
+}
+
 .footer-links {
     list-style: none;
     padding: 0;
     margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.55rem 1.15rem;
 }
 
-.footer-links li + li,
-.footer-contact p + p {
-    margin-top: 0.45rem;
+.footer-links a {
+    position: relative;
+    display: inline-block;
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    padding-bottom: 0.15rem;
+}
+
+.footer-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 2px;
+    background: var(--yellow);
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 0.28s ease;
+}
+
+.footer-links a:hover::after,
+.footer-links a:focus-visible::after {
+    transform: scaleX(1);
+}
+
+.footer-contact {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 0.55rem 0.85rem;
+    margin-bottom: 1.75rem;
+    padding: 0.85rem 1.2rem;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(6px);
+    font-weight: 700;
+}
+
+.footer-dot {
+    width: 0.35rem;
+    height: 0.35rem;
+    border-radius: 50%;
+    background: var(--yellow);
+    flex: 0 0 auto;
 }
 
 .footer-legal {
+    width: 100%;
     border-top: 1px solid rgba(255, 255, 255, 0.14);
-    margin-top: 2rem;
-    padding: 1.2rem 0 1.5rem;
-    font-size: 0.95rem;
+    padding-top: 1.2rem;
+    font-size: 0.92rem;
+}
+
+.footer-legal p {
+    color: rgba(255, 255, 255, 0.72);
+}
+
+@keyframes footer-band {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
 }
 
 .page-hero {
@@ -847,6 +947,21 @@ textarea.form-control {
     .hero-actions,
     .hero-actions .btn {
         width: 100%;
+    }
+
+    .footer-contact {
+        flex-direction: column;
+        gap: 0.55rem;
+        border-radius: 1.25rem;
+        padding: 1rem 1.15rem;
+    }
+
+    .footer-dot {
+        display: none;
+    }
+
+    .site-footer .logo-pad img {
+        height: 72px;
     }
 }
 

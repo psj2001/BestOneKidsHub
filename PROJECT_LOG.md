@@ -2,10 +2,11 @@
 
 Read this before changing the site. Add a new dated entry at the top whenever something is implemented or changed.
 
-The public site is a static BestOneKidsHub demo in this folder, viewed at `http://127.0.0.1:5500/`. Port 8080 is used by another app. Do not invent fees, hours, qualifications, student numbers, testimonials, awards, extra approvals, or social URLs. The confirmed age range is 6 months to 8 years. The public email is contact@bestonekidshub.com and the phone is shown as 058 829 7987. Keep the HTML Codex credit in the footer. Do not publish a production domain until one is confirmed.
+The public site is a static BestOneKidsHub demo in this folder, viewed at `http://127.0.0.1:5500/`. Port 8080 is used by another app. Do not invent fees, hours, qualifications, student numbers, testimonials, awards, extra approvals, or social URLs. The confirmed age range is 6 months to 8 years. The public email is contact@bestonekidshub.com and the phone is shown as 058 829 7987. Do not restore the HTML Codex credit in the footer. Do not publish a production domain until one is confirmed.
 
 ## 2026-12-08
 
+- Rebuilt the site footer as a centered composition: logo, short blurb, horizontal links, contact row, and legal lines. Removed the Designed by HTML Codex credit from every page. Files: `index.html`, `about.html`, `programs.html`, `facilities.html`, `gallery.html`, `contact.html`, `css/brand.css`.
 - Removed the homepage paragraph that explained BestOneKidsHub as the public name of the registered company, with the January 2025 founding and MBZ City location. Files: `index.html`.
 - Replaced the public email with contact@bestonekidshub.com and showed the phone as 058 829 7987. Call and WhatsApp links still use +971 58 829 7987. Files: `index.html`, `about.html`, `programs.html`, `facilities.html`, `gallery.html`, `contact.html`.
 - Added a homepage section stating the centre serves children from 6 months to 8 years, with a new photo. Removed lines that said ages were unpublished, and added the range to About and Programs. Files: `index.html`, `about.html`, `programs.html`, `img/home-ages.jpg`, `CLIENT_CONFIRMATION.md`.
