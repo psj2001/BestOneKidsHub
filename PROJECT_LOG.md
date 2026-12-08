@@ -6,6 +6,7 @@ The public site is a static BestOneKidsHub demo in this folder, viewed at `http:
 
 ## 2026-12-08
 
+- Removed the homepage paragraph that explained BestOneKidsHub as the public name of the registered company, with the January 2025 founding and MBZ City location. Files: `index.html`.
 - Replaced the public email with contact@bestonekidshub.com and showed the phone as 058 829 7987. Call and WhatsApp links still use +971 58 829 7987. Files: `index.html`, `about.html`, `programs.html`, `facilities.html`, `gallery.html`, `contact.html`.
 - Added a homepage section stating the centre serves children from 6 months to 8 years, with a new photo. Removed lines that said ages were unpublished, and added the range to About and Programs. Files: `index.html`, `about.html`, `programs.html`, `img/home-ages.jpg`, `CLIENT_CONFIRMATION.md`.
 
