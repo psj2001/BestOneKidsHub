@@ -2,12 +2,13 @@
 
 This file lists facts that are still missing and demo content that should be approved before the website is treated as final. Nothing in this list has been invented on the public pages.
 
+Confirmed contact and ages: the public email is contact@bestonekidshub.com, the phone is shown as 058 829 7987, and the centre serves children from 6 months to 8 years.
+
 ## Missing business details
 
 - Production website domain. Open Graph URLs, canonical links and `sitemap.xml` locations are root-relative until a domain is confirmed.
 - Street address, building name and unit number. The site currently says Mohammed Bin Zayed City, Abu Dhabi, UAE, with coordinates 24.3340874, 54.5315323.
 - Opening hours and holiday closures.
-- Accepted age groups.
 - Admission fees, registration fees and what is included.
 - Session days and times, including times for Mental Calculation Education Training.
 - Group size or capacity.
